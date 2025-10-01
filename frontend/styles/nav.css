@@ -1,0 +1,69 @@
+.nav {
+  position: fixed;
+  top: 0;
+  background-color: #1ABC9C;
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  padding: 15px;
+  width: 100%;
+  z-index: 1000;
+  height: 60px; 
+}
+
+body {
+    padding-top: 50px; 
+}
+
+.nav li {
+  position: relative;
+  margin: 0 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #1ABC9C; 
+  border-radius: 5px;
+}
+
+.annonce1 {
+  background-color: #1ABC9C;
+  color: white;
+  padding: 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.annonce-menu {
+  display: none;
+  position: absolute;
+  background-color: #1ABC9C;
+  list-style: none;
+  min-width: 160px;
+}
+
+.annonce-menu .nav-link {
+  padding: 10px 20px;
+}
+
+.nav li:hover .annonce-menu {
+  display: block;
+}
+
+.search-bar {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid white;
+  margin-left: 20px;
+  font-size: 1em;
+  outline: none;
+}

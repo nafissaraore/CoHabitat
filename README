@@ -1,0 +1,26 @@
+CoHabitat est une Plateforme web en PHP permettant :
+aux propriétaires de publier des annonces de location ou de colocation
+aux locataires de consulter les offres, réserver un logement
+aux utilisateurs d’échanger via une messagerie intégrée après acceptation de la réservation.
+
+Les fonctionnalités
+1: Utilisateurs
+Inscription et connexion sécurisée
+Rôles : locataire ou propriétaire
+
+2: Propriétaires
+
+Publier des annonces de location ou colocation
+Gérer leurs logements
+Visualiser les réservations reçues
+Accepter / refuser une réservation
+Messagerie avec le locataire après acceptation
+
+3: Locataires
+
+Rechercher et consulter les annonces
+Réserver un logement
+Voir ses réservations
+Messagerie avec le propriétaire après acceptation
+
+ La base de données est en  MySQL.
